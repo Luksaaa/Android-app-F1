@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "873986451808",
+    "firebase_url": "https://formula1-6b02c-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "formula1-6b02c",
+    "storage_bucket": "formula1-6b02c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873986451808:android:5f3b0c97fbce876b7b9605",
+        "android_client_info": {
+          "package_name": "com.example.f1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "873986451808-8nrbh0d8gdoeq6t9j7ho1b3q5o05af6v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6TInxlg6fCuQjqc4MmMZrjbiXk2bfo2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "873986451808-8nrbh0d8gdoeq6t9j7ho1b3q5o05af6v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
