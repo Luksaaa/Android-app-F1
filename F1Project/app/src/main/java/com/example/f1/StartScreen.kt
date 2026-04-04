@@ -32,7 +32,7 @@ class StartScreen : AppCompatActivity() {
         val myRef = FirebaseDatabase.getInstance().getReferenceFromUrl("https://formula1-6b02c-default-rtdb.europe-west1.firebasedatabase.app/")
         val typeface = Typeface.createFromAsset(assets, "pricedown bl.otf")
 
-        val play = findViewById<Button>(R.id.Play)
+        val play = findViewById<TextView>(R.id.Play)
         val SPLASH_SCREEN = 10
         val username = findViewById<TextView>(R.id.username)
         val txt = findViewById<TextView>(R.id.txt)
@@ -277,6 +277,3 @@ class StartScreen : AppCompatActivity() {
 
     }
 }
-
-
-
