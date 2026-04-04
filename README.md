@@ -34,7 +34,3 @@ This mobile application was developed as a High School Graduation Project. It is
 
 ## About the Project
 This project was created as a final thesis for high school graduation. It represents the culmination of studies in computer science and mobile application development.
-
----
-Author: Luksa
-Year: 2024/2025
